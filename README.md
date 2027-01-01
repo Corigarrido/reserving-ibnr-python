@@ -28,7 +28,7 @@ This repository reproduces the workflow commonly performed in insurance companie
 
 ✅ 05 IBNR Estimation
 
-⬜ 06 Reserve Diagnostics
+✅ 06 Reserve Diagnostics
 
 ⬜ 07 Power BI Dashboard
 
