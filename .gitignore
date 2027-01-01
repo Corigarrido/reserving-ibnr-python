@@ -235,5 +235,5 @@ __pycache__/
 # Generated outputs
 # ====================================
 
-results/*.xlsx
-results/*.csv
+!/results/
+!/results/*.csv
