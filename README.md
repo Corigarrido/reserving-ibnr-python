@@ -1,10 +1,10 @@
 # Reserving IBNR in Python
 
+Professional actuarial portfolio project focused on insurance reserving using Python.
+
 A complete actuarial project developed in Python to estimate IBNR reserves using the Chain Ladder methodology.
 
 This repository reproduces the workflow commonly performed in insurance companies, from raw claims data to reserve estimation and reporting.
-
-## 
 
 ## Main Features
 
@@ -16,115 +16,33 @@ This repository reproduces the workflow commonly performed in insurance companie
 * Export results
 * Visualize trends
 
-## 
-
-## Project Status
-
-\# Reserving IBNR in Python
-
-
-
-Professional actuarial portfolio project focused on insurance reserving using Python.
-
-
-
-\---
-
-
-
-\## Project Roadmap
-
-
+## Project Roadmap
 
 ✅ 01 Generate Synthetic Claims Dataset
 
-
-
 ✅ 02 Exploratory Data Analysis
-
-
 
 ⬜ 03 Development Triangle
 
-
-
 ⬜ 04 Chain Ladder
-
-
 
 ⬜ 05 IBNR Estimation
 
-
-
 ⬜ 06 Reserve Diagnostics
-
-
 
 ⬜ 07 Power BI Dashboard
 
-
-
 ⬜ 08 SQL Analytics
-
-
 
 ⬜ 09 Machine Learning
 
-
-
 ⬜ 10 IFRS 17 Analytics
 
+## Technologies
 
+Python | Pandas | NumPy | Matplotlib | OpenPyXL | Power BI | SQL | Git | GitHub
 
-\---
-
-
-
-\## Technologies
-
-
-
-Python
-
-
-
-Pandas
-
-
-
-NumPy
-
-
-
-Matplotlib
-
-
-
-OpenPyXL
-
-
-
-Power BI
-
-
-
-SQL
-
-
-
-Git
-
-
-
-GitHub
-
-
-
-\---
-
-
-
-\## Repository Structure
+## Repository Structure
 
 
 
