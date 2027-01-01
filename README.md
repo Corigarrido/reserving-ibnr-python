@@ -22,9 +22,9 @@ This repository reproduces the workflow commonly performed in insurance companie
 
 ✅ 02 Exploratory Data Analysis
 
-⬜ 03 Development Triangle
+✅ 03 Development Triangle
 
-⬜ 04 Chain Ladder
+✅ 04 Chain Ladder
 
 ⬜ 05 IBNR Estimation
 
